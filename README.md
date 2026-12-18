@@ -64,14 +64,15 @@ anomaly_detection_svm_if_ship_engine
 
 
 ### Technologies Used
-# Python 3
-# Scikit-learn (PCA, One-Class SVM, Isolation Forest)
-# Pandas, NumPy, SciPy (Data manipulation)
-# Matplotlib, Seaborn, Networkx (Visualisation)
-# Jupyter Notebook / Google Colab
+- Python 3
+- Scikit-learn (PCA, One-Class SVM, Isolation Forest)
+- Pandas, NumPy, SciPy (Data manipulation)
+- Matplotlib, Seaborn, Networkx (Visualisation)
+- Jupyter Notebook / Google Colab
 
 
 ### Acknowledgments
 This project was completed as part of the Data Science Career Accelerator at the University of Cambridge (2024).
 
-
+### What does this project demonstrates
+This project demonstrates practical application of unsupervised machine learning for industrial anomaly detection, with potential applications across maritime and other heavy industry sectors.
