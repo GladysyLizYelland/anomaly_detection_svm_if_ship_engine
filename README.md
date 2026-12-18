@@ -56,7 +56,7 @@ anomaly_detection_svm_if_ship_engine
 └── README.md                    # Project documentation 
 ```
 ### Future Work 
--Validate findings with domain expert knowledge and operational data
+- Validate findings with domain expert knowledge and operational data
 
 ### Getting Started
 - Clone the repository
