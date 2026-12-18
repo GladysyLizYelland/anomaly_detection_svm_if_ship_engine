@@ -36,6 +36,10 @@ Two unsupervised machine learning models—One-Class Support Vector Machine (One
     to the middle 50% of values (Q_1 to Q_3) rather than averages, the baseline resists distortion from extreme historical outliers and flags
     observations outside calculated upper and lower fences (Q_1 - 1.5 * IQR) and (Q_3 + 1.5 * IQR) as anomalies.
 
+  - **Findings:** Applying IQR across the dataset flagged 2% of observations as anomalous. However, while IQR reliably isolates single-variable extremes without being distorted
+    by skewed distributions, it evaluates each feature independently and cannot capture non-linear interactions across multiple engine sensors—motivating the transition to
+    unsupervised machine learning.
+
 ### Project Structure
 
 anomaly_detection_svm_if/
