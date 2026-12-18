@@ -1,2 +1,64 @@
 # anomaly_detection_svm_if_ship_engine
-Marine Engine Anomaly Detection Using Unsupervised Machine Learning models
+
+## Detecting Anomalous Activity in Ship Engines Using Machine Learning
+
+### Aim:
+To prevent costly breakdowns at sea, this project applies automated anomaly detection to maritime predictive maintenance. By continuously analyzing engine sensor metrics like temperature, pressure, and RPM, the system identifies early warning signs of mechanical failure before critical damage occurs.
+
+### Overview
+
+Two unsupervised machine learning models—One-Class Support Vector Machine (One-Class SVM) and Isolation Forest—were trained to establish a baseline of normal engine behavior and flag operational outliers, comparing their sensitivity and effectiveness in detecting mechanical anomalies against a traditional statistical benchmark.
+
+### Data Source:  Devabrat, M., 2022. Predictive Maintenance on Ship's Main Engine using AI. https://dx.doi.org/10.21227/g3za-v415.
+
+
+### Project Objectives
+
+- Explore & Audit: Assess sensor data quality, feature distributions, missing values, duplicates, and extreme outliers.
+- Preprocess & Engineer Features: Scale and prepare multivariate engine metrics to preserve anomaly signals.
+- Statistical Benchmarking: Establish a univariate anomaly baseline using the Interquartile Range (IQR) method.
+- Unsupervised Modelling: Train, tune, and compare One-Class SVM and Isolation Forest to capture multidimensional engine faults.
+- Report Findings: Synthesize model trade-offs and operational insights into a comprehensive technical report.
+
+
+### Analysis Workflow & Key Findings
+
+
+  #### 1. Exploratory Data Analysis (EDA)
+
+  - Assessed data quality, feature distributions, missing values, duplicates, and anomalies across all six input features.
+  - Identified non-normal, heavy-tailed distributions with structural groupings, confirming that parametric thresholds (such as Z-scores) were unsuitable.
+
+  #### 2. Statistical Baseline (IQR)
+
+  - Implemented the Interquartile Range (IQR) method as a univariate statistical baseline, flagging 2.16% of observations as anomalous.
+  - Demonstrated that while IQR captures single-variable extremes, it fails to account for non-linear relationships across multiple engine sensors—motivating the shift to
+    unsupervised machine learning.
+
+### Project Structure
+
+anomaly_detection_svm_if/
+├── data/
+│   └── ship_engine_data.csv      # Raw engine performance dataset
+├── notebooks/
+│   └── anomaly_detection_with_machine_learning.ipynb   # Notebook with full analysis & workflow
+└── docs/
+    └── anomaly_detection_report.pdf      # Detailed technical report
+Getting Started
+
+Clone the repository
+Install required dependencies (see notebook for package requirements)
+Run the Jupyter notebook for step-by-step analysis
+Refer to the technical report for detailed methodology and results
+Technologies Used
+
+Python 3
+Scikit-learn (PCA, One-Class SVM, Isolation Forest)
+Pandas, NumPy, SciPy (Data manipulation)
+Matplotlib, Seaborn, Networkx (Visualisation)
+Jupyter Notebook / Google Colab
+Acknowledgments
+
+This project was completed as part of the Data Science Career Accelerator at the University of Cambridge (2024).
+
+
