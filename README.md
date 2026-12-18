@@ -52,6 +52,33 @@ anomaly_detection_svm_if_ship_engine/
     └── anomaly_detection_report.pdf      # Detailed technical report
 ```
 
+.
+├── bank_data/                   # Data storage layer
+│   ├── raw/                     # Raw, unstructured transcripts and documents
+│   ├── parsed/                  # Structured formats extracted from raw text
+│   ├── preprocessed/            # Cleaned, tokenised text data optimized for NLP
+│   ├── sentimented/             # Preprocessed data with sentiment scores/metrics added
+│   └── topics/                  # Final processed text mapped with dominant themes/topics
+│
+├── notebooks/                   # R&D and analysis environment
+|   |__ import/                  # import pdf transcripts and vides into the raw directory
+│   ├── parser/                  # Raw text extraction and structured parsing pipelines
+│   ├── eda/                     # Exploratory Data Analysis notebooks
+│   ├── preprocessing/           # Text cleansing, tokenisation, and normalization routines
+│   ├── sentiment_analysis/      # Sentiment scoring models and implementation i.e. Finbert
+│   ├── topic_modeling/          # BERTopic pipelines optimised with FinTextSim vs. BGE baselines
+│   ├── llm/                     # Prompt engineering and fine-tuning experiments (e.g., FinGPT, Gemini, Llama 3.3) 
+│   ├── consolidate/             # Data merging, alignment, and schema aggregation
+│   ├── summarisation.ipynb      # Text summarisation methods (extractive/abstractive)
+│   └── visualization/           # Notebooks for generating analytical plots and charts
+│
+├── reports/                     # Generated insights, final documentation, and project findings
+├── requirements.txt             # Python dependencies and library versions
+|- Banks_Transcript_MetaData.json # Configurations for downloading bank transcripts to their target folders.
+|
+├── .gitignore                   # Specified files and directories hidden from version control
+└── README.md                    # Project documentation 
+
 ### Getting Started
 - Clone the repository
 - Install required dependencies (see notebook for package requirements)
