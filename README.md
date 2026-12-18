@@ -42,28 +42,32 @@ Two unsupervised machine learning models—One-Class Support Vector Machine (One
 
 ### Project Structure
 
-anomaly_detection_svm_if/
+    ```text
+anomaly_detection_svm_if_ship_engine/
 ├── data/
 │   └── ship_engine_data.csv      # Raw engine performance dataset
 ├── notebooks/
 │   └── anomaly_detection_with_machine_learning.ipynb   # Notebook with full analysis & workflow
 └── docs/
     └── anomaly_detection_report.pdf      # Detailed technical report
-Getting Started
+```
 
-Clone the repository
-Install required dependencies (see notebook for package requirements)
-Run the Jupyter notebook for step-by-step analysis
-Refer to the technical report for detailed methodology and results
-Technologies Used
+### Getting Started
+- Clone the repository
+- Install required dependencies (see notebook for package requirements)
+- Run the Jupyter notebook for step-by-step analysis
+- Refer to the technical report for detailed methodology and results.
 
-Python 3
-Scikit-learn (PCA, One-Class SVM, Isolation Forest)
-Pandas, NumPy, SciPy (Data manipulation)
-Matplotlib, Seaborn, Networkx (Visualisation)
-Jupyter Notebook / Google Colab
-Acknowledgments
 
+### Technologies Used
+# Python 3
+# Scikit-learn (PCA, One-Class SVM, Isolation Forest)
+# Pandas, NumPy, SciPy (Data manipulation)
+# Matplotlib, Seaborn, Networkx (Visualisation)
+# Jupyter Notebook / Google Colab
+
+
+### Acknowledgments
 This project was completed as part of the Data Science Career Accelerator at the University of Cambridge (2024).
 
 
