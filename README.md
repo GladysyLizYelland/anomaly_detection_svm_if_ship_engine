@@ -15,11 +15,11 @@ Two unsupervised machine learning models—One-Class Support Vector Machine (One
 
 ### Project Objectives
 
-- Explore & Audit: Assess sensor data quality, feature distributions, missing values, duplicates, and extreme outliers.
-- Preprocess & Engineer Features: Scale and prepare multivariate engine metrics to preserve anomaly signals.
-- Statistical Benchmarking: Establish a univariate anomaly baseline using the Interquartile Range (IQR) method.
-- Unsupervised Modelling: Train, tune, and compare One-Class SVM and Isolation Forest to capture multidimensional engine faults.
-- Report Findings: Synthesize model trade-offs and operational insights into a comprehensive technical report.
+- **Explore & Audit:** Assess sensor data quality, feature distributions, missing values, duplicates, and extreme outliers.
+- **Preprocess & Engineer Features:** Scale and prepare multivariate engine metrics to preserve anomaly signals.
+- **Statistical Benchmarking:** Establish a univariate anomaly baseline using the Interquartile Range (IQR) method.
+- **Unsupervised Modelling:** Train, tune, and compare One-Class SVM and Isolation Forest to capture multidimensional engine faults.
+- **Report Findings:** Synthesise model trade-offs and operational insights into a comprehensive technical report.
 
 
 ### Analysis Workflow & Key Findings
@@ -32,7 +32,7 @@ Two unsupervised machine learning models—One-Class Support Vector Machine (One
 
   #### 2. Statistical Baseline (IQR)
 
-  - :Methodology: Implemented the Interquartile Range (IQR) method as a univariate statistical baseline for each individual sensor metric. By anchoring normal operating limits
+  - **Methodology:** Implemented the Interquartile Range (IQR) method as a univariate statistical baseline for each individual sensor metric. By anchoring normal operating limits
     to the middle 50% of values (Q_1 to Q_3) rather than averages, the baseline resists distortion from extreme historical outliers and flags
     observations outside calculated upper and lower fences (Q_1 - 1.5 * IQR) and (Q_3 + 1.5 * IQR) as anomalies.
 
