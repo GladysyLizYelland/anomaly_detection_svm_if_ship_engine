@@ -32,10 +32,9 @@ Two unsupervised machine learning models—One-Class Support Vector Machine (One
 
   #### 2. Statistical Baseline (IQR)
 
-  ##### - Methodolog: 
-          Implemented the Interquartile Range (IQR) method as a univariate statistical baseline for each individual sensor metric. By anchoring normal operating limits
-          to the middle 50% of values (\(Q_{1}\) to \(Q_{3}\)) rather than averages, the baseline resists distortion from extreme historical outliers and flags
-          observations outside calculated upper and lower fences (\(Q_1 - 1.5 \times \text{IQR}\) and \(Q_3 + 1.5 \times \text{IQR}\)) as anomalies.
+  - Methodolog: Implemented the Interquartile Range (IQR) method as a univariate statistical baseline for each individual sensor metric. By anchoring normal operating limits
+    to the middle 50% of values (\(Q_{1}\) to \(Q_{3}\)) rather than averages, the baseline resists distortion from extreme historical outliers and flags
+    observations outside calculated upper and lower fences (\(Q_1 - 1.5 \times \text{IQR}\) and \(Q_3 + 1.5 \times \text{IQR}\)) as anomalies.
 
 ### Project Structure
 
