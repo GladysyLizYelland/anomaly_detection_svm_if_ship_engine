@@ -9,7 +9,8 @@ To prevent costly breakdowns at sea, this project applies automated anomaly dete
 
 Two unsupervised machine learning models—One-Class Support Vector Machine (One-Class SVM) and Isolation Forest—were trained to establish a baseline of normal engine behavior and flag operational outliers, comparing their sensitivity and effectiveness in detecting mechanical anomalies against a traditional statistical benchmark.
 
-### Data Source:  Devabrat, M., 2022. Predictive Maintenance on Ship's Main Engine using AI. https://dx.doi.org/10.21227/g3za-v415.
+### Data Source:  
+- Devabrat, M., 2022. Predictive Maintenance on Ship's Main Engine using AI. https://dx.doi.org/10.21227/g3za-v415.
 
 
 ### Project Objectives
